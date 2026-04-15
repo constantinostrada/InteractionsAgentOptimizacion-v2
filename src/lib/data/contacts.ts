@@ -1,0 +1,58 @@
+import { Contact } from '@/types/contact';
+
+export const INITIAL_CONTACTS: Contact[] = [
+  {
+    id: '1',
+    name: 'Ana García',
+    email: 'ana.garcia@techcorp.com',
+    company: 'TechCorp S.A.',
+    phone: '+34 612 345 678',
+    createdAt: '2024-01-15T09:00:00.000Z',
+    updatedAt: '2024-01-15T09:00:00.000Z',
+  },
+  {
+    id: '2',
+    name: 'Carlos Martínez',
+    email: 'carlos.martinez@innovatech.es',
+    company: 'InnovaTech',
+    phone: '+34 698 765 432',
+    createdAt: '2024-02-03T11:30:00.000Z',
+    updatedAt: '2024-03-10T14:00:00.000Z',
+  },
+  {
+    id: '3',
+    name: 'Laura Sánchez',
+    email: 'l.sanchez@globaldigital.io',
+    company: 'Global Digital',
+    phone: '+34 655 321 987',
+    createdAt: '2024-02-20T08:45:00.000Z',
+    updatedAt: '2024-02-20T08:45:00.000Z',
+  },
+  {
+    id: '4',
+    name: 'Marcos López',
+    email: 'marcos@nexusventures.com',
+    company: 'Nexus Ventures',
+    phone: '+34 677 111 222',
+    createdAt: '2024-03-01T16:15:00.000Z',
+    updatedAt: '2024-04-05T10:00:00.000Z',
+  },
+  {
+    id: '5',
+    name: 'Elena Romero',
+    email: 'elena.romero@brightmind.co',
+    company: 'BrightMind Co.',
+    phone: '+34 600 444 555',
+    createdAt: '2024-03-18T13:00:00.000Z',
+    updatedAt: '2024-03-18T13:00:00.000Z',
+  },
+  {
+    id: '6',
+    name: 'David Torres',
+    email: 'dtorres@alphasystems.net',
+    company: 'Alpha Systems',
+    phone: '+34 633 888 999',
+    createdAt: '2024-04-02T10:30:00.000Z',
+    updatedAt: '2024-04-02T10:30:00.000Z',
+  },
+];
