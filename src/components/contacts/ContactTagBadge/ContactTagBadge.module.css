@@ -1,0 +1,30 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.cliente {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+
+.proveedor {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.socio {
+  background: #fce7f3;
+  color: #be185d;
+}
+
+.otro {
+  background: #f3f4f6;
+  color: #374151;
+}
