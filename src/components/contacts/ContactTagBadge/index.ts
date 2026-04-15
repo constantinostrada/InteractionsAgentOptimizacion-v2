@@ -1,0 +1,1 @@
+export { ContactTagBadge } from './ContactTagBadge';

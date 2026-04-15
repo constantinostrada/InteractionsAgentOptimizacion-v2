@@ -1,0 +1,86 @@
+.deleteButton {
+  padding: 0.55rem 1.1rem;
+  border: 1.5px solid #fca5a5;
+  border-radius: 8px;
+  background: #fff;
+  color: #dc2626;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    background 0.15s ease,
+    border-color 0.15s ease;
+  font-family: inherit;
+}
+
+.deleteButton:hover {
+  background: #fef2f2;
+  border-color: #ef4444;
+}
+
+.confirmRow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  background: #fef2f2;
+  border: 1.5px solid #fca5a5;
+  border-radius: 8px;
+  padding: 0.65rem 1rem;
+}
+
+.confirmText {
+  font-size: 0.875rem;
+  color: #374151;
+  flex: 1;
+}
+
+.confirmText strong {
+  color: #111827;
+}
+
+.confirmDelete {
+  padding: 0.4rem 0.9rem;
+  border: none;
+  border-radius: 6px;
+  background: #dc2626;
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease;
+  font-family: inherit;
+}
+
+.confirmDelete:hover:not(:disabled) {
+  background: #b91c1c;
+}
+
+.confirmDelete:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cancelDelete {
+  padding: 0.4rem 0.9rem;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 6px;
+  background: #fff;
+  color: #374151;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    background 0.15s ease,
+    border-color 0.15s ease;
+  font-family: inherit;
+}
+
+.cancelDelete:hover:not(:disabled) {
+  background: #f9fafb;
+}
+
+.cancelDelete:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

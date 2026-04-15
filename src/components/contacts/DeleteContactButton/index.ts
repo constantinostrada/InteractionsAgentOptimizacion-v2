@@ -1,0 +1,1 @@
+export { DeleteContactButton } from './DeleteContactButton';

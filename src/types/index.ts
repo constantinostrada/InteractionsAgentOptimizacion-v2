@@ -24,4 +24,27 @@ export interface FormState<T> {
   isValid: boolean;
 }
 
-// Add more types as needed for your application
+// ---------------------------------------------------------------------------
+// Contacts
+// ---------------------------------------------------------------------------
+
+export type ContactTag = 'cliente' | 'proveedor' | 'socio' | 'otro';
+
+export interface Contact {
+  id: string;
+  firstName: string;
+  lastName: string;
+  email: string;
+  phone: string;
+  company: string;
+  position: string;
+  tag: ContactTag;
+  notes: string;
+  avatarColor: string;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export type ContactFormData = Omit<Contact, 'id' | 'avatarColor' | 'createdAt' | 'updatedAt'>;
+
+export type ContactFormErrors = Partial<Record<keyof ContactFormData, string>>;
