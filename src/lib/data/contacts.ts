@@ -1,0 +1,67 @@
+import { Contact } from '@/types/contact';
+
+export const initialContacts: Contact[] = [
+  {
+    id: '1',
+    name: 'Ana García',
+    email: 'ana.garcia@techcorp.com',
+    company: 'TechCorp',
+    phone: '+34 612 345 678',
+    createdAt: new Date('2024-01-10T09:00:00'),
+  },
+  {
+    id: '2',
+    name: 'Carlos López',
+    email: 'carlos.lopez@innovatek.io',
+    company: 'InnovaTek',
+    phone: '+34 623 456 789',
+    createdAt: new Date('2024-01-15T11:30:00'),
+  },
+  {
+    id: '3',
+    name: 'María Rodríguez',
+    email: 'mrodriguez@techcorp.com',
+    company: 'TechCorp',
+    phone: '+34 634 567 890',
+    createdAt: new Date('2024-02-02T08:45:00'),
+  },
+  {
+    id: '4',
+    name: 'Javier Martínez',
+    email: 'jmartinez@nexusgroup.es',
+    company: 'Nexus Group',
+    phone: '+34 645 678 901',
+    createdAt: new Date('2024-02-14T14:20:00'),
+  },
+  {
+    id: '5',
+    name: 'Laura Sánchez',
+    email: 'laura.sanchez@innovatek.io',
+    company: 'InnovaTek',
+    createdAt: new Date('2024-03-01T10:00:00'),
+  },
+  {
+    id: '6',
+    name: 'Pedro Fernández',
+    email: 'pfernandez@techcorp.com',
+    company: 'TechCorp',
+    phone: '+34 667 890 123',
+    createdAt: new Date('2024-03-10T16:00:00'),
+  },
+  {
+    id: '7',
+    name: 'Sofía Torres',
+    email: 'storres@nexusgroup.es',
+    company: 'Nexus Group',
+    phone: '+34 678 901 234',
+    createdAt: new Date('2024-03-20T09:15:00'),
+  },
+  {
+    id: '8',
+    name: 'Diego Herrero',
+    email: 'dherrero@datasync.net',
+    company: 'DataSync',
+    phone: '+34 689 012 345',
+    createdAt: new Date('2024-04-05T12:00:00'),
+  },
+];

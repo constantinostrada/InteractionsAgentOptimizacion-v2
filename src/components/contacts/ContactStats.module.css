@@ -1,0 +1,172 @@
+.statsSection {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* ── Total card ── */
+.totalCard {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.25rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  min-width: 130px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.totalLabel {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #6b7280;
+}
+
+.totalNumber {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1;
+  color: #111827;
+}
+
+/* ── Companies card ── */
+.companiesCard {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.cardTitle {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #6b7280;
+  margin-bottom: 0.85rem;
+}
+
+.companyList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.companyRow {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.companyRank {
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #9ca3af;
+  min-width: 1rem;
+  text-align: right;
+}
+
+.companyName {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #374151;
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.barTrack {
+  flex: 2;
+  height: 6px;
+  background: #f3f4f6;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.barFill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #6366f1, #8b5cf6);
+  transition: width 0.4s ease;
+}
+
+.companyCount {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #6366f1;
+  min-width: 1.5rem;
+  text-align: right;
+}
+
+/* ── Last added card ── */
+.lastCard {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.5rem;
+  min-width: 200px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.lastName {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lastEmail {
+  font-size: 0.8rem;
+  color: #6b7280;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lastDate {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+.emptyState {
+  font-size: 0.85rem;
+  color: #9ca3af;
+  font-style: italic;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .statsSection {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .companiesCard {
+    grid-column: 1 / -1;
+    order: 3;
+  }
+}
+
+@media (max-width: 480px) {
+  .statsSection {
+    grid-template-columns: 1fr;
+  }
+
+  .companiesCard {
+    grid-column: unset;
+    order: unset;
+  }
+}
