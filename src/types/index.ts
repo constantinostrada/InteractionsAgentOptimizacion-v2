@@ -25,3 +25,22 @@ export interface FormState<T> {
 }
 
 // Add more types as needed for your application
+
+// Contact registry types
+export type {
+  ContactId,
+  Contact,
+  NewContact,
+  UpdateContact,
+  ContactSearchField,
+  SortDirection,
+  ContactSortOptions,
+  DateRangeFilter,
+  ContactFilters,
+  PaginationParams,
+  PaginationMeta,
+  PaginatedResult,
+  PaginatedContacts,
+  ContactQuery,
+} from './contact';
+export { toContactId, isContact } from './contact';
